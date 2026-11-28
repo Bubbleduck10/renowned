@@ -1,0 +1,2 @@
+Emoji graphics: Twemoji by Twitter/X and contributors, CC-BY 4.0 (https://github.com/jdecked/twemoji)
+Sound effects: Mixkit free license (https://mixkit.co/license/#sfxFree)

@@ -1,0 +1,292 @@
+{
+ "bass_hit": {
+  "category": "impact",
+  "duration": 1.1,
+  "hit": 0.058
+ },
+ "cam_digital_shutter": {
+  "category": "camera",
+  "duration": 1.51,
+  "hit": 0.04
+ },
+ "cam_shutter": {
+  "category": "camera",
+  "duration": 0.35,
+  "hit": 0.136
+ },
+ "coin_prize": {
+  "category": "money",
+  "duration": 1.96,
+  "hit": 0.0
+ },
+ "coins": {
+  "category": "money",
+  "duration": 1.02,
+  "hit": 0.046
+ },
+ "crowd_applause": {
+  "category": "crowd",
+  "duration": 11.09,
+  "hit": 0.749
+ },
+ "crowd_cheer": {
+  "category": "crowd",
+  "duration": 10.06,
+  "hit": 0.575
+ },
+ "crowd_laugh": {
+  "category": "crowd",
+  "duration": 4.12,
+  "hit": 0.122
+ },
+ "err_bass_buzzer": {
+  "category": "error / wrong",
+  "duration": 2.55,
+  "hit": 0.0
+ },
+ "err_wrong_buzz": {
+  "category": "error / wrong",
+  "duration": 1.74,
+  "hit": 0.001
+ },
+ "fail": {
+  "category": "error / wrong",
+  "duration": 3.0,
+  "hit": 0.005
+ },
+ "fx_radio_static": {
+  "category": "texture / sparkle",
+  "duration": 1.31,
+  "hit": 0.0
+ },
+ "fx_sparkle": {
+  "category": "texture / sparkle",
+  "duration": 1.3,
+  "hit": 0.195
+ },
+ "fx_wand_sparkle": {
+  "category": "texture / sparkle",
+  "duration": 2.5,
+  "hit": 0.059
+ },
+ "glitch": {
+  "category": "texture / sparkle",
+  "duration": 1.4,
+  "hit": 0.0
+ },
+ "heart_cinematic": {
+  "category": "heartbeat",
+  "duration": 5.86,
+  "hit": 0.226
+ },
+ "heart_single": {
+  "category": "heartbeat",
+  "duration": 1.1,
+  "hit": 0.011
+ },
+ "imp_big_cinematic": {
+  "category": "impact",
+  "duration": 7.93,
+  "hit": 2.177
+ },
+ "imp_future_bass": {
+  "category": "impact",
+  "duration": 2.75,
+  "hit": 0.026
+ },
+ "imp_movie": {
+  "category": "impact",
+  "duration": 5.99,
+  "hit": 1.4
+ },
+ "imp_quick_zoom": {
+  "category": "impact",
+  "duration": 1.22,
+  "hit": 0.125
+ },
+ "imp_short_boom": {
+  "category": "impact",
+  "duration": 1.26,
+  "hit": 0.009
+ },
+ "imp_sub_knock": {
+  "category": "impact",
+  "duration": 3.0,
+  "hit": 1.067
+ },
+ "imp_wood_hit": {
+  "category": "impact",
+  "duration": 0.42,
+  "hit": 0.046
+ },
+ "impact_deep": {
+  "category": "impact",
+  "duration": 4.06,
+  "hit": 0.557
+ },
+ "level_done": {
+  "category": "game (avoid: Angel disliked)",
+  "duration": 3.54,
+  "hit": 0.051
+ },
+ "money_coins_handling": {
+  "category": "money",
+  "duration": 1.14,
+  "hit": 0.04
+ },
+ "money_drop": {
+  "category": "money",
+  "duration": 1.22,
+  "hit": 0.098
+ },
+ "money_slot_payout": {
+  "category": "money",
+  "duration": 10.86,
+  "hit": 0.0
+ },
+ "notif_bell": {
+  "category": "notification / ding",
+  "duration": 3.36,
+  "hit": 0.081
+ },
+ "notif_correct": {
+  "category": "notification / ding",
+  "duration": 1.96,
+  "hit": 0.0
+ },
+ "notif_cyber": {
+  "category": "notification / ding",
+  "duration": 2.12,
+  "hit": 0.0
+ },
+ "notif_message": {
+  "category": "notification / ding",
+  "duration": 1.06,
+  "hit": 0.044
+ },
+ "notif_reveal": {
+  "category": "notification / ding",
+  "duration": 2.27,
+  "hit": 0.029
+ },
+ "pop_hard": {
+  "category": "pop",
+  "duration": 1.17,
+  "hit": 0.0
+ },
+ "pop_light": {
+  "category": "pop",
+  "duration": 0.18,
+  "hit": 0.008
+ },
+ "rise_cinematic": {
+  "category": "riser",
+  "duration": 2.58,
+  "hit": 2.498
+ },
+ "rise_space_stutter": {
+  "category": "riser",
+  "duration": 6.54,
+  "hit": 6.25
+ },
+ "tape_record_scratch": {
+  "category": "tape / vinyl",
+  "duration": 1.11,
+  "hit": 0.012
+ },
+ "tape_rewind_fast": {
+  "category": "tape / vinyl",
+  "duration": 1.92,
+  "hit": 0.191
+ },
+ "tape_stretch": {
+  "category": "tape / vinyl",
+  "duration": 2.69,
+  "hit": 0.312
+ },
+ "tape_vinyl_stop": {
+  "category": "tape / vinyl",
+  "duration": 3.73,
+  "hit": 0.01
+ },
+ "time_clock_fast": {
+  "category": "clock / countdown",
+  "duration": 2.48,
+  "hit": 0.101
+ },
+ "time_countdown_bleeps": {
+  "category": "clock / countdown",
+  "duration": 5.0,
+  "hit": 0.0
+ },
+ "time_tick_single": {
+  "category": "clock / countdown",
+  "duration": 0.85,
+  "hit": 0.104
+ },
+ "trans_slide_hit": {
+  "category": "transition (subtle)",
+  "duration": 1.11,
+  "hit": 0.259
+ },
+ "trans_soft_wind": {
+  "category": "transition (subtle)",
+  "duration": 1.39,
+  "hit": 0.161
+ },
+ "trans_swipe": {
+  "category": "transition (subtle)",
+  "duration": 1.06,
+  "hit": 0.241
+ },
+ "trans_tech_slide": {
+  "category": "transition (subtle)",
+  "duration": 1.65,
+  "hit": 0.175
+ },
+ "trans_ui_zoom_in": {
+  "category": "transition (subtle)",
+  "duration": 1.15,
+  "hit": 0.298
+ },
+ "trans_ui_zoom_out": {
+  "category": "transition (subtle)",
+  "duration": 1.15,
+  "hit": 0.325
+ },
+ "ui_key_single": {
+  "category": "click / typing",
+  "duration": 1.21,
+  "hit": 0.0
+ },
+ "ui_mouse_click": {
+  "category": "click / typing",
+  "duration": 0.46,
+  "hit": 0.103
+ },
+ "ui_select_click": {
+  "category": "click / typing",
+  "duration": 1.1,
+  "hit": 0.0
+ },
+ "ui_typewriter_ding": {
+  "category": "click / typing",
+  "duration": 1.76,
+  "hit": 0.111
+ },
+ "ui_typing_short": {
+  "category": "click / typing",
+  "duration": 3.88,
+  "hit": 0.162
+ },
+ "whoosh_cine": {
+  "category": "transition (subtle)",
+  "duration": 1.33,
+  "hit": 1.081
+ },
+ "whoosh_fast": {
+  "category": "transition (subtle)",
+  "duration": 1.76,
+  "hit": 0.724
+ }
+}

@@ -1,0 +1,27 @@
+# Renowned: code + small brand assets only. Footage, renders, and third-party audio stay local.
+node_modules/
+raw/
+out/
+remotion/out/
+__pycache__/
+*.pyc
+
+# media in working folders (keep the .py edit scripts)
+work/**
+!work/
+!work/*.py
+
+# remotion public: keep icons + brand only (Mixkit music/sfx may not be redistributed; drafts/clips are personal footage)
+remotion/public/**
+!remotion/public/
+!remotion/public/icons/
+!remotion/public/icons/**
+!remotion/public/brand/
+!remotion/public/brand/**
+assets/sounds/
+
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
